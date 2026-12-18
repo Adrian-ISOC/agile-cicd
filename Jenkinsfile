@@ -11,7 +11,7 @@ pipeline {
     agent any
 
     parameters {
-        string(name: 'DOCKERHUB_NAMESPACE', defaultValue: 'CAMBIAR_USUARIO_DOCKERHUB',
+        string(name: 'DOCKERHUB_NAMESPACE', defaultValue: 'adriandoc1999',
                description: 'Usuario u organización de DockerHub donde se publica la imagen')
         booleanParam(name: 'PUSH_IMAGE', defaultValue: true,
                      description: 'Publicar la imagen en DockerHub al terminar')
@@ -66,7 +66,8 @@ pipeline {
                 script {
                     def scannerHome = tool 'SonarScanner'
                     withSonarQubeEnv('sonarqube') {
-                        sh "${scannerHome}/bin/sonar-scanner -Dsonar.projectVersion=${IMAGE_TAG}"
+                        // maxspace: con poca RAM el analizador JS (Node) no arrancaba en 300 s
+                        sh "${scannerHome}/bin/sonar-scanner -Dsonar.projectVersion=${IMAGE_TAG} -Dsonar.javascript.node.maxspace=1024"
                     }
                 }
             }
