@@ -1,0 +1,3 @@
+# SonarQube local (http://localhost:9000) - proyecto agiles-tasks-api, 2026-12-18T05:24:37Z
+{"projectStatus":{"status":"OK","conditions":[],"ignoredConditions":false,"caycStatus":"compliant"}}
+{"component":{"key":"agiles-tasks-api","name":"Agiles Tasks API","qualifier":"TRK","measures":[{"metric":"coverage","value":"91.2","bestValue":false},{"metric":"bugs","value":"0","bestValue":true},{"metric":"code_smells","value":"0","bestValue":true},{"metric":"duplicated_lines_density","value":"0.0","bestValue":true},{"metric":"ncloc","value":"151"},{"metric":"vulnerabilities","value":"0","bestValue":true},{"metric":"security_hotspots","value":"0","bestValue":true}]}}

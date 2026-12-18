@@ -1,0 +1,36 @@
+
+> agiles-tasks-api@1.0.0 test
+> jest --ci --coverage
+
+PASS tests/app.test.js
+  GET /health
+    ✓ responde 200 con estado ok (51 ms)
+  GET /api/sum
+    ✓ suma dos números (6 ms)
+    ✓ rechaza parámetros no numéricos (4 ms)
+    ✓ rechaza parámetros ausentes (6 ms)
+  CRUD /api/tasks
+    ✓ empieza con la lista vacía (9 ms)
+    ✓ crea una tarea y la lista (22 ms)
+    ✓ valida el título al crear (16 ms)
+    ✓ obtiene una tarea por id (9 ms)
+    ✓ devuelve 404 para ids inexistentes o inválidos (19 ms)
+    ✓ actualiza título y estado (10 ms)
+    ✓ valida los campos al actualizar (12 ms)
+    ✓ elimina una tarea (8 ms)
+  Manejo de errores
+    ✓ devuelve 404 en rutas desconocidas (4 ms)
+    ✓ devuelve 400 con JSON inválido (6 ms)
+
+--------------|---------|----------|---------|---------|-------------------
+File          | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+--------------|---------|----------|---------|---------|-------------------
+All files     |    98.8 |    94.44 |     100 |    98.8 |                   
+ app.js       |   98.11 |    94.11 |     100 |   98.11 | 89                
+ taskStore.js |     100 |       95 |     100 |     100 | 57                
+--------------|---------|----------|---------|---------|-------------------
+Test Suites: 1 passed, 1 total
+Tests:       14 passed, 14 total
+Snapshots:   0 total
+Time:        2.14 s
+Ran all test suites.
