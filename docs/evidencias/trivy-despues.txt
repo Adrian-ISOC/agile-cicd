@@ -1,0 +1,5 @@
+
+adriandoc1999/agiles-tasks-api:1.0.1 (alpine 3.25.1)
+====================================================
+Total: 0 (HIGH: 0, CRITICAL: 0)
+
