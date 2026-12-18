@@ -1,0 +1,15 @@
+node_modules
+coverage
+reports
+tests
+infra
+docs
+.git
+.github
+.gitignore
+.gitattributes
+Jenkinsfile
+sonar-project.properties
+*.md
+*.zip
+.env
