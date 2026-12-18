@@ -1,0 +1,7 @@
+# Imágenes construidas localmente
+IMAGE                                   ID             DISK USAGE   CONTENT SIZE   EXTRA
+adriandoc1999/agiles-tasks-api:1.0.0    3d1c707cfa98        251MB         64.1MB        
+adriandoc1999/agiles-tasks-api:1.0.1    b1df1c8b3314        251MB         64.1MB        
+adriandoc1999/agiles-tasks-api:latest   b1df1c8b3314        251MB         64.1MB        
+
+# Publicada en https://hub.docker.com/r/adriandoc1999/agiles-tasks-api (tags 1.0.1 y latest)

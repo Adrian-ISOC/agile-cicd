@@ -16,8 +16,11 @@ LABEL org.opencontainers.image.title="agiles-tasks-api" \
       org.opencontainers.image.description="API de tareas - práctica CI/CD CESA7000" \
       org.opencontainers.image.version="${APP_VERSION}"
 
-# Actualiza paquetes del sistema base para reducir CVEs que reporta Trivy
-RUN apk upgrade --no-cache
+# Actualiza paquetes del sistema base para reducir CVEs que reporta Trivy y elimina
+# npm/corepack: la app no los usa en ejecución y su dependencia "tar" traía CVEs HIGH.
+RUN apk upgrade --no-cache \
+ && rm -rf /usr/local/lib/node_modules/npm /usr/local/lib/node_modules/corepack \
+           /usr/local/bin/npm /usr/local/bin/npx /usr/local/bin/corepack
 
 WORKDIR /app
 COPY --from=deps --chown=node:node /app/node_modules ./node_modules
